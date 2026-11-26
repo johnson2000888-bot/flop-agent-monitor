@@ -1,0 +1,8 @@
+{
+  "name": "flop-agent-monitor",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {"demo": "node monitor.mjs", "live": "node monitor.mjs --live", "test": "node --test checks.test.mjs"},
+  "engines": {"node": ">=22"}
+}
